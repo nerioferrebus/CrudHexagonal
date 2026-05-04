@@ -1,0 +1,29 @@
+# Dependencias
+/vendor/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+error_log
+*.log
+
+# Archivos temporales del editor/IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Archivos de diagnóstico temporales
+check_syntax.php
+check_db.php
+check_db2.php
+test_insert.php
+fix_redirects.php
+fix_db.php
+
+# Gemini/Antigravity
+.gemini/
